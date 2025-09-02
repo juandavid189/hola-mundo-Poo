@@ -1,0 +1,15 @@
+# Definimos una clase llamada Saludo
+class Saludo:
+    # El constructor se ejecuta al crear un objeto
+    def __init__(self, mensaje):
+        self.mensaje = mensaje  # Guardamos el mensaje en una propiedad
+
+    # Método que imprime el mensaje
+    def mostrar_saludo(self):
+        print(self.mensaje)
+
+# Creamos un objeto de la clase Saludo, pasándole el mensaje "Hola, mundo"
+mi_saludo = Saludo("Hola, mundo")
+
+# Llamamos al método para mostrar el saludo
+mi_saludo.mostrar_saludo()
